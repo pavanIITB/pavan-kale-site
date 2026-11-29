@@ -1,27 +1,18 @@
 ---
-title: Shipping the first Sipwise bottle
-description: How a problem I kept running into became the first Sipwise smart bottle.
+title: "Shipping the first Sipwise bottle"
+description: "What changed when the prototype became something we could send to somebody."
 date: 2026-11-27
+topic: sipwise
 cover:
-  image: /assets/journey/glass.webp
-  alt: "A clear water bottle on a tabletop"
-  caption: "A water bottle sitting within reach (illustrative photo)"
-  width: 640
-  height: 420
+  image: /assets/portfolio/sipwise-classic.webp
+  alt: "A black Sipwise Classic bottle and its illuminated display"
+  caption: "The Sipwise Classic today"
+  width: 900
+  height: 720
 ---
 
-I used to sit down to work with a full bottle next to me and go hours without taking a sip. The water was already there. What I needed was a reminder I’d actually notice.
+Holding the first finished Sipwise bottle was a relief. We’d spent months making changes and trying again when something failed. I’d been close enough to the work that I knew how to get around many of its quirks. Someone opening a box at home wouldn’t have that context.
 
-At IIT Bombay, I started working on a bottle that would give me that reminder itself. It took months of prototyping to get to the point where the bottle could light up and prompt me to drink. From there, we kept adjusting it until we had something we could ship.
+Shipping made me think about the ordinary details. Would someone know what the light meant? Could they get started from what came in the box? Would the next bottle behave the same way? A finished bottle gave us somewhere to begin answering those questions. I’m grateful to the people who helped us get it that far.
 
-I remember holding the first finished Sipwise bottle. Getting a prototype to work had taken persistence. Getting it into someone else’s hands had taken a team. I felt proud of what we’d made and relieved that it was finally out in the world.
-
-The change from prototype to product is easy to underestimate. As soon as the bottle was with someone else, they could use it around their own schedule and in places we hadn’t considered. That was part of what made shipping meaningful to me. We could start learning how it fit into someone’s day from the people who had it in their hands.
-
-## A different kind of milestone
-
-On the bench, you usually know the sequence of steps that makes a prototype behave. A finished product goes out with instructions and has to explain enough of that sequence on its own. The important questions become very ordinary. Can somebody unpack it, understand where to begin, and use it again later without remembering every detail from the first day?
-
-I look back on the first bottle as the point when that part of the work could begin. The months of adjustments gave us something we could put into someone else’s hands. After that, we could learn from what they did with it, including the parts of their experience we hadn’t thought to test in our own workspace.
-
-*Adapted from [my LinkedIn post on shipping our first product](https://www.linkedin.com/posts/pavan-kale-548871185_foundersjourney-firstproduct-sipwise-activity-7251204555281944577-hUDX) and [the Sipwise origin story](https://sipwise.store/pages/contact).*
+[My LinkedIn post about shipping the first bottle](https://www.linkedin.com/posts/pavan-kale-548871185_foundersjourney-firstproduct-sipwise-activity-7251204555281944577-hUDX)

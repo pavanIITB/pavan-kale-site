@@ -1,15 +1,31 @@
 ---
 layout: base.njk
 title: Blog
-description: Pavan Kale’s blog about building products and running Sipwise.
+description: Pavan Kale’s notes on student projects, IIT Bombay, Sipwise, and working with a small team.
 ---
 <header class="page-heading">
   <h1>Blog</h1>
-  <p class="lede">Notes on building products and running Sipwise.</p>
+  <p class="lede">Student projects and a few things I’m learning at Sipwise.</p>
 </header>
-{% set posts = collections.posts %}
-{% if posts.length %}
-  {% include "post-list.njk" %}
+{% if collections.posts.length %}
+  {% set topics = {
+    projects: "Student projects",
+    iit: "IIT Bombay",
+    sipwise: "Building Sipwise",
+    team: "Working with a team",
+    notes: "Short notes"
+  } %}
+  {% set hidePostDates = true %}
+  {% for topic, heading in topics %}
+    {% set posts = collections.posts | postsInTopic(topic) %}
+    {% set compact = topic == "notes" %}
+    {% if posts.length %}
+    <section class="page-section" aria-labelledby="{{ topic }}">
+      <h2 id="{{ topic }}">{{ heading }}</h2>
+      {% include "post-list.njk" %}
+    </section>
+    {% endif %}
+  {% endfor %}
 {% else %}
   <p class="muted">There are no published posts yet.</p>
 {% endif %}

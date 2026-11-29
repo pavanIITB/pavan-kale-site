@@ -1,24 +1,20 @@
 ---
-title: Starting with a personal problem
-description: A way to turn an everyday frustration into a useful product question.
+title: "How Sipwise started"
+description: "A full bottle, a habit I kept missing, and an idea for the bottle itself."
 date: 2026-11-26
-sample: true
+topic: sipwise
 cover:
-  image: /assets/journey/glass.webp
-  alt: "A clear water bottle on a tabletop"
-  caption: "A water bottle sitting within reach (illustrative photo)"
-  width: 640
-  height: 420
+  image: /assets/portfolio/sipwise-classic.webp
+  alt: "A black Sipwise Classic bottle and its illuminated display"
+  caption: "The Sipwise Classic today"
+  width: 900
+  height: 720
 ---
 
-Start by writing down the last three times the problem happened. Where were you? What were you doing? What did you try, and where did that approach fall short?
+I tracked plenty of things while I was at IIT Bombay, but I couldn’t get into the habit of logging water. I could ignore a reminder on my phone and keep working with a full bottle right beside me.
 
-The answers might change what you build. Forgetting to drink during a long stretch of work, for example, is a different problem from being unable to find water. Once you can describe the moment when someone needs help, it gets easier to see which features belong in the first version.
+Then I saw a bottle that displayed the temperature. I wondered whether the bottle could tell me how much water I’d had and remind me to take another sip. Putting the reminder where the water already was felt worth trying.
 
-Then talk to someone who has faced a similar problem and ask for their last example. If they describe the same moment in a different setting, you may have found a useful pattern. If the stories diverge, keep those differences in mind before designing for a broad group. An example with a clear context gives you something you can observe and test.
+I began prototyping while I was still at IIT Bombay. The small question in front of me was whether the bottle could [give me a cue I’d notice](../designing-for-a-daily-habit/) during an ordinary workday.
 
-## Leave room for other people’s versions
-
-A frustration you’ve experienced gives you good access to one example. It also gives you a set of assumptions about what a useful response would be. Write those assumptions down before you ask somebody else. They might agree about the problem but disagree about when a reminder would help, where it should appear, or which part of the problem matters most.
-
-At that point, turn the question into a small trial. You might place a simple cue where the problem happens and see whether people notice it during an ordinary day. Someone getting on with their usual work is a better test of the idea than a conversation where you’ve already explained exactly what the cue is for.
+[My early introduction to Sipwise](https://www.linkedin.com/posts/pavan-kale-548871185_sipwise-intro-video-activity-7170703765241479171-WgHw)

@@ -1,6 +1,6 @@
 {
   "name": "Pavan Kale",
-  "description": "Pavan Kale’s personal website and blog.",
+  "description": "Pavan Kale, founder of Sipwise. Notes on student projects, starting a company, and making physical products.",
   "portrait": "/assets/portrait.png",
   "umamiWebsiteId": "da6ac8ee-fbc1-413a-a49a-6f67ebc747c1",
   "links": [
@@ -13,10 +13,10 @@
   },
   "linkedPosts": [
     {
-      "title": "What debugging taught me about resilience",
-      "description": "On broken builds at IIT Bombay and the mindset I brought to Sipwise.",
+      "title": "Doing everything as a founder",
+      "description": "A note on learning to share the work as a team grows.",
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/posts/pavan-kale-548871185_iitbombay-resilience-startupmindset-activity-7363496285095493635-mqmm"
+      "url": "https://www.linkedin.com/posts/pavan-kale-548871185_chief-everything-officer-not-something-activity-7253443468193107968-_6oE"
     }
   ]
 }

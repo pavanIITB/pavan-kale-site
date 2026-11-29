@@ -1,24 +1,16 @@
 ---
-title: Testing the whole product
-description: A checklist for the experience around the thing you built.
+title: "What building a physical product has taught me"
+description: "The use of testing a bottle the way someone receives and lives with it."
 date: 2026-11-26
-sample: true
+topic: sipwise
 cover:
-  image: /assets/journey/testing.webp
-  alt: "A person drawing at a workbench with scattered tools"
-  caption: "Drawing at a workbench (illustrative photo)"
-  width: 640
-  height: 420
+  image: /assets/portfolio/sipwise-classic.webp
+  alt: "A black Sipwise Classic bottle and its illuminated display"
+  caption: "The Sipwise Classic today"
+  width: 900
+  height: 720
 ---
 
-A working prototype usually starts at the point where its maker already knows what to do. A customer starts with a box, a set of expectations, and their own routine.
+At Sipwise I’ve worked across the electronics and firmware, talked to people using the bottle, and helped pack orders. Moving between those jobs changed what I thought counted as finishing the product. A reminder can work perfectly on the bench and still be confusing to someone opening the box.
 
-Watch someone open the box and go through setup. Check what happens when they return to the product a few days later, after they’ve forgotten the instructions. Write down anything they have to look up or ask about. Those moments are part of the product and can be tested with the same care as the hardware.
-
-Run the test with the same packaging, instructions, and accessories a real customer would get. If a simple setup step fails, it helps to know whether the problem started in the instructions, on the product, or during unpacking. Repeat the test after changing just that part. You’ll learn more than you would by redesigning every touchpoint at once.
-
-## Include the moments people recover
-
-A person’s first week rarely follows the exact sequence in an instruction sheet. They might be interrupted halfway through setup, leave the product alone for several days, or lend it to somebody who hasn’t seen the instructions. Those are ordinary situations to include in a test. They often show whether the product gives someone enough feedback to figure out what state it’s in.
-
-When you find a sticking point, write down what the person tried first. Their choice gives you a clue about what the product is already communicating. An improvement might be as small as putting a status indication where someone actually looks or giving the same name to an action in both the instructions and the interface.
+I like tests that start with the product as someone receives it. Open it, try it without help, and come back to it several days later. That gets the setup, instructions, and the bottle itself into the same test. It gives the team something specific to improve before [making the next batch](../from-one-unit-to-a-batch/).

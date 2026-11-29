@@ -12,7 +12,7 @@ A static personal site with a homepage, blog and Topmate booking page. Eleventy 
 ## Publish a post
 
 1. Copy [src/blog/example.md](src/blog/example.md) to a new file in `src/blog/`. Use a short, lowercase, hyphenated file name like `building-a-first-prototype.md`.
-2. Set the title, description and date. Write the post underneath the front matter. Add a `cover` with its image path, alt text, caption, width, and height to show a photo above the post.
+2. Set the title, description and date. Write the post underneath the front matter. Set `topic` to `projects`, `iit`, `sipwise`, or `team` to place it in that Blog section. Posts without a topic appear under Short notes. Add a `cover` with its image path, alt text, caption, width, and height to show a photo above the post.
 3. Change `draft: true` to `draft: false` when it’s ready. The example remains a draft.
 4. Commit the file to `main`. The Pages workflow updates the homepage, the blog and the post’s own URL after each push.
 
@@ -72,7 +72,7 @@ Sign in to Umami and open the website overview to see visitors, views by page, a
 
 ## Site photos
 
-Project photos are from the earlier personal portfolio. Illustrative photos are from [Unsplash](https://unsplash.com/license).
+Project photos are from Pavan’s personal archive and portfolio. The Sipwise Classic image comes from [Sipwise](https://sipwise.store/). Illustrative photos in the asset library are from [Unsplash](https://unsplash.com/license).
 
 - [Circuit board](https://images.unsplash.com/photo-1518770660439-4636190af475)
 - [Code on screen](https://images.unsplash.com/photo-1461749280684-dccba630e2f6)

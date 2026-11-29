@@ -1,25 +1,16 @@
 ---
-title: What an eight-by-eight Snake game taught me
-description: A small Arduino makerthon project about constraints, readable controls, and finishing a working demo.
+title: "Snake on an eight-by-eight display"
+description: "A small Arduino makerthon project that rewarded a tight scope."
 date: 2026-11-27
+topic: projects
 cover:
   image: /assets/portfolio/breadboard.jpg
-  alt: "An electronics prototype assembled on a breadboard"
-  caption: "Another electronics build from my student portfolio"
+  alt: "An LED matrix connected to a breadboard and wires"
+  caption: "The LED matrix and wiring from my Snake project"
   width: 1200
   height: 900
 ---
 
-One of my small student projects was a version of Snake on an eight-by-eight LED matrix. Four switches handled the directions, and a separate LCD displayed the score. The entire game world had sixty-four pixels. I built it for an Arduino makerthon and placed first.
+At an Arduino makerthon, I made Snake on an eight-by-eight LED matrix. There was just enough space for the snake and its food. A missed turn was obvious because there was nowhere for the game to hide it.
 
-## Every pixel had a job
-
-A small display makes it obvious when a design asks too much of the person using it. There wasn’t room for a long instruction screen or a lot of visual detail. Someone had to be able to see where the snake was, where it could go, and whether the switch they had just pressed had done something. The switches and the display were most of the experience.
-
-Putting the score on a separate screen was also a useful division of work. The main display could keep showing the play area while the LCD handled information about progress. On a bigger project that decision might have disappeared into a discussion about all the things the interface could display. With this hardware, the limits made it easier to decide.
-
-## A useful kind of small
-
-I like returning to this project because of how modest it was. A working version gave other people something they could try immediately. It gave me a chance to see which parts made sense without my explaining how to play or how the electronics were connected. That kind of feedback became available as soon as the basic game worked.
-
-I still think about that scale when a project starts to get complicated. There’s often a version small enough for someone to try today. What you learn from it can make the next version much clearer.
+I liked that I could hand it to someone and get an answer very quickly. Could they tell which direction they were moving? Did the controls react in time? I was building more complicated things around then, including [Doctor Pi](../doctor-pi-student-robot/). The little game is still a reminder that a working version can teach you a lot at a very small scale.

@@ -1,24 +1,16 @@
 ---
-title: What belongs in a build log
-description: A lightweight record of experiments, settings, and results.
+title: "What I write down while building"
+description: "A few lines that make it easier to return to a problem."
 date: 2026-11-26
-sample: true
+topic: notes
 cover:
-  image: /assets/journey/notebook.webp
-  alt: "An open notebook with a pen"
-  caption: "A notebook ready for observations (illustrative photo)"
-  width: 640
-  height: 420
+  image: /assets/portfolio/trainer-on-bench.jpg
+  alt: "A student trainer aircraft on a workbench"
+  caption: "An AeRoVe trainer aircraft on the bench"
+  width: 1200
+  height: 636
 ---
 
-Write the log as you go. Start with the version, the change, and what you expected to see. Add the measurement or observation and the next step. If you can fit that in one paragraph, you’re much more likely to do it for every version.
+I’ve come back to a test and remembered the result without remembering what I changed. A line or two at the time saves me from trying to recreate it from memory.
 
-Details become useful when they explain something. A photo of the setup can capture the position of a sensor. A note about the supply voltage or the browser version can distinguish an apparent regression from a change in the test environment. Include enough context that you could check the result again in a month.
-
-Give failed attempts the same treatment as successful ones. They can save somebody an afternoon when the problem comes back. In a team, a shared log also makes it easier to spot two people testing the same idea with different assumptions.
-
-## Write for the next person who has the problem
-
-Imagine someone inherits the build three months later. They’re trying to decide whether a symptom is new. A useful log gives them a place to start. They can look up when the behavior first appeared, see the conditions of the test, and decide what to reproduce before replacing parts.
-
-Put the results somewhere close to the work. If the experiment changed a drawing, link the entry from that revision. If a physical prototype is still around, put its label in the log. A short record that can be found next to the thing it describes is much more likely to survive a busy week than a long document that nobody knows where to look for.
+What I changed, what I saw, and what I want to try next are usually enough. A note can make it easier for somebody else to pick up the work. It also gives me a better starting point the next time I see the [same kind of bug](../what-debugging-taught-me/).

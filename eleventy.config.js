@@ -26,6 +26,9 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("readableDate", (value) => readableDate.format(value));
   eleventyConfig.addFilter("isoDate", (value) => value.toISOString().slice(0, 10));
+  eleventyConfig.addFilter("postsInTopic", (posts, topic) =>
+    posts.filter((post) => post.data.topic === topic)
+  );
 
   eleventyConfig.addFilter("youtubeEmbedUrl", (value) => {
     if (!value || !URL.canParse(value)) return "";

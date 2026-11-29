@@ -1,6 +1,7 @@
 export default {
   layout: "post.njk",
   section: "blog",
+  topic: "notes",
   eleventyComputed: {
     permalink(data) {
       if (data.page.inputPath.endsWith(".md")) {

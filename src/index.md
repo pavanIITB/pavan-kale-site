@@ -8,14 +8,14 @@ intro: Thanks for stopping by. I’m the founder of Sipwise. It started with a f
 
 ## Before Sipwise
 
-I studied materials science and electrical engineering at IIT Bombay. I liked the workshop because it gave me a quick way to find out what I’d misunderstood. You could spend an evening drawing how parts were supposed to fit, then put them together the next morning and see exactly where they didn’t.
-
-I started thinking about what happened after the workshop when two friends and I started [Agriyan](blog/agriyan/). On onion farms in Dhule, we’d seen how hard it could be to find people to weed during the short window when it needed doing. We thought a small robot might help. In the field, a row could look different from the last one, and dust found its way into places we hadn’t thought much about. We wound down Agriyan, but I took a question from it that I still use. What would this have to do on an ordinary day for someone to keep using it?
+I studied materials science and electrical engineering at IIT Bombay. I liked the workshop because it gave me a quick way to find out what I’d misunderstood. When we built [Doctor Pi](blog/doctor-pi-student-robot/), a small robot that looked for spots on leaves, I learned how much could change once the camera and arm had to work together.
 
 <figure class="journey-photo">
-  <img src="assets/portfolio/agriyan-field.webp" width="740" height="592" loading="lazy" alt="Agriyan’s wheeled prototype between rows of plants">
-  <figcaption>Testing the Agriyan prototype in the field</figcaption>
+  <img src="assets/portfolio/doctor-pi.jpg" width="900" height="900" loading="lazy" alt="Pavan working on the Doctor Pi robot">
+  <figcaption>Working on Doctor Pi at IIT Bombay</figcaption>
 </figure>
+
+I started thinking about what happened after the workshop when two friends and I started [Agriyan](blog/agriyan/). On onion farms in Dhule, we’d seen how hard it could be to find people to weed during the short window when it needed doing. We thought a small robot might help. In the field, a row could look different from the last one, and dust found its way into places we hadn’t thought much about. We wound down Agriyan, but I took a question from it that I still use. What would this have to do on an ordinary day for someone to keep using it?
 
 ## From a full bottle to a first product
 

@@ -1,18 +1,18 @@
 # Pavan Kale’s personal site
 
-A static personal site with a homepage, blog and Topmate booking page. Eleventy generates the pages from Markdown and templates.
+A static personal site with a homepage, blog, and email contact link. Eleventy generates the pages from Markdown and templates.
 
 ## Update the site
 
 - Edit the homepage headline, bio, and video introduction in [src/index.md](src/index.md).
 - Set `videoUrl` and `videoTitle` in the homepage front matter to change the embedded YouTube video.
-- Edit your social links, Topmate links and links to posts published elsewhere in [src/_data/site.json](src/_data/site.json).
+- Edit your email address, social links, and links to posts published elsewhere in [src/_data/site.json](src/_data/site.json).
 - Replace [src/assets/portrait.png](src/assets/portrait.png) to update the site portrait, favicon, and link preview image.
 
 ## Publish a post
 
 1. Copy [src/blog/example.md](src/blog/example.md) to a new file in `src/blog/`. Use a short, lowercase, hyphenated file name like `building-a-first-prototype.md`.
-2. Set the title, description and date. Write the post underneath the front matter. Set `topic` to `projects`, `iit`, `sipwise`, or `team` to place it in that Blog section. Posts without a topic appear under Short notes. Add a `cover` with its image path, alt text, caption, width, and height to show a photo above the post.
+2. Set the title, description and date. Write the post underneath the front matter. Set `topic` to `projects`, `iit`, `sipwise`, or `team` to place it in that Blog section. Posts without a topic appear under Short notes. Add a `cover` with its image path, alt text, caption, width, and height to show a photo above the post and a thumbnail in the Blog archive.
 3. Change `draft: true` to `draft: false` when it’s ready. The example remains a draft.
 4. Commit the file to `main`. The Pages workflow updates the homepage, the blog and the post’s own URL after each push.
 

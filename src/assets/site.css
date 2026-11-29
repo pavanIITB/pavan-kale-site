@@ -251,14 +251,38 @@ strong, b, th { font-weight: 600; }
   border-bottom: 1px solid var(--line);
 }
 
-.post-title a {
+.post-title a,
+.post-preview {
   color: var(--ink);
   text-decoration: none;
 }
 
-.post-title a:hover {
+.post-title a:hover,
+.post-preview:hover .post-title {
   color: var(--link);
   text-decoration: underline;
+}
+
+.post-preview {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  min-width: 0;
+}
+
+.post-thumbnail {
+  flex: none;
+  width: clamp(3.75rem, 18vw, 5.5rem);
+  height: auto;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: .3rem;
+}
+
+.post-description {
+  display: block;
+  margin-top: .3rem;
+  color: var(--muted);
 }
 
 .post-list p { margin: .3rem 0 0; }
@@ -278,37 +302,6 @@ strong, b, th { font-weight: 600; }
 .archive-link { display: inline-block; margin-top: 1rem; }
 .back-link { display: inline-block; margin-bottom: .8rem; }
 .post-date { display: block; margin: .7rem 0 0; }
-
-.button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 2.75rem;
-  padding: .45rem .85rem;
-  border-radius: .35rem;
-  background: var(--link);
-  color: #fff;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.button:hover {
-  background: var(--link-hover);
-  color: #fff;
-}
-
-.booking {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: .85rem 1.5rem;
-  margin-top: 0;
-  padding-block: 1.25rem;
-  border-bottom: 1px solid var(--line);
-}
-
-.booking p { margin: .25rem 0 0; }
 
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { color: var(--muted); font-size: .9375rem; }

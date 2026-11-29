@@ -1,10 +1,18 @@
 <ul class="post-list">
   {% for post in posts %}
   <li>
-    <div>
-      <p class="post-title"><a href="{{ post.url | url }}">{{ post.data.title }}</a></p>
-      {% if post.data.description and not compact %}<p>{{ post.data.description }}</p>{% endif %}
-    </div>
+    <a class="post-preview" href="{{ post.url | url }}">
+      {% set thumbnail = post.data.thumbnail or post.data.cover %}
+      {% if showThumbnails and thumbnail %}
+      <img class="post-thumbnail" src="{{ thumbnail.image | url }}" width="{{ thumbnail.width }}" height="{{ thumbnail.height }}" alt="" loading="lazy" decoding="async">
+      {% endif %}
+      <span>
+        <span class="post-title">{{ post.data.title }}</span>
+        {% if post.data.description and not compact %}
+        <span class="post-description">{{ post.data.description }}</span>
+        {% endif %}
+      </span>
+    </a>
     {% if not hidePostDates %}
       {% if post.data.sample %}
       <span class="post-source">Sample post</span>

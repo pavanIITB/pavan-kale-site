@@ -11,7 +11,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{{ description or site.description }}">
-  {% if sample or page.url == '/404.html' %}<meta name="robots" content="noindex">{% endif %}
+  {% if sample or noindex or page.url == '/404.html' %}<meta name="robots" content="noindex">{% endif %}
   <meta name="theme-color" content="#fffcf8">
   <title>{{ pageTitle }}</title>
   <link rel="icon" href="{{ site.portrait | url }}" type="image/png">
@@ -27,7 +27,7 @@
   <meta property="og:image:alt" content="{{ site.name }}">
   <meta name="twitter:card" content="summary">
   {% endif %}
-  <link rel="stylesheet" href="{{ '/assets/site.css' | url }}?v=9">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | url }}?v=10">
   <link rel="stylesheet" href="{{ '/assets/palette.css' | url }}">
   {% if site.umamiWebsiteId and pagesHostname %}
   <script defer
@@ -52,7 +52,7 @@
         <ul class="nav-list">
           <li><a href="{{ '/' | url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a></li>
           <li><a href="{{ '/blog/' | url }}"{% if page.url == '/blog/' %} aria-current="page"{% elif section == 'blog' %} aria-current="location"{% endif %}>Blog</a></li>
-          <li><a href="{{ '/schedule/' | url }}"{% if page.url == '/schedule/' %} aria-current="page"{% endif %}>Schedule a call</a></li>
+          <li><a href="mailto:{{ site.contactEmail }}">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -63,13 +63,12 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>{{ site.name }}</span>
-      {% if site.links.length %}
       <ul class="link-list">
+        <li><a href="{{ '/assets/pavan-kale-resume-2023.pdf' | url }}">Résumé (2023)</a></li>
         {% for link in site.links %}
         <li><a href="{{ link.url }}">{{ link.label }}</a></li>
         {% endfor %}
       </ul>
-      {% endif %}
     </div>
   </footer>
 </body>

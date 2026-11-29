@@ -16,6 +16,7 @@ description: Pavan Kale’s notes on student projects, IIT Bombay, Sipwise, and 
     notes: "Short notes"
   } %}
   {% set hidePostDates = true %}
+  {% set showThumbnails = true %}
   {% for topic, heading in topics %}
     {% set posts = collections.posts | postsInTopic(topic) %}
     {% set compact = topic == "notes" %}

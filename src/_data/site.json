@@ -3,15 +3,12 @@
   "origin": "https://pavankale.com",
   "description": "Pavan Kale, founder of Sipwise. Notes on student projects, starting a company, and making physical products.",
   "portrait": "/assets/portrait.png",
+  "contactEmail": "hi@pavankale.com",
   "umamiWebsiteId": "da6ac8ee-fbc1-413a-a49a-6f67ebc747c1",
   "links": [
     { "label": "LinkedIn", "url": "https://in.linkedin.com/in/kalepavan" },
     { "label": "Instagram", "url": "https://www.instagram.com/wisemansips/" }
   ],
-  "booking": {
-    "callUrl": "https://topmate.io/pavan_kale/1433697",
-    "profileUrl": "https://topmate.io/pavan_kale"
-  },
   "linkedPosts": [
     {
       "title": "Doing everything as a founder",

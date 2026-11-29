@@ -17,6 +17,21 @@ export default function (eleventyConfig) {
   eleventyConfig.addGlobalData("pagesHostname", pagesOrigin ? new URL(pagesOrigin).hostname : "");
   eleventyConfig.setNunjucksEnvironmentOptions({ autoescape: true });
 
+  eleventyConfig.htmlTransformer.addPosthtmlPlugin("html", () => (tree) =>
+    tree.match({ tag: "a" }, (link) => {
+      const href = link.attrs?.href?.trim();
+      if (!href || /^(#|mailto:|tel:)/i.test(href) || "download" in link.attrs) return link;
+
+      link.attrs.target = "_blank";
+      link.attrs["aria-description"] ??= "Opens in a new tab";
+      const rel = new Set(link.attrs.rel?.split(/\s+/).filter(Boolean));
+      rel.delete("opener");
+      rel.add("noopener");
+      link.attrs.rel = [...rel].join(" ");
+      return link;
+    })
+  );
+
   eleventyConfig.addCollection("posts", (collection) =>
     collection
       .getFilteredByGlob("src/blog/*.md")

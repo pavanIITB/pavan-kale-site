@@ -4,6 +4,10 @@ seoTitle: "Beehive Monitoring at IIT Bombay | Pavan Kale"
 description: "My M.Tech thesis at IIT Bombay and the challenge of making a hive monitor useful between visits."
 date: 2026-11-29
 topic: projects
+thumbnail:
+  image: /assets/beekeeping/hive-inspection.webp
+  width: 900
+  height: 720
 ---
 
 A beekeeper can open a hive and see what’s happening at that moment. I was interested in the time between those visits. What could we leave with the hive that would keep a record, and what would that record tell someone when they came back? That was the question behind my M.Tech thesis at IIT Bombay.

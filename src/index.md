@@ -4,10 +4,6 @@ seoTitle: "Pavan Kale | Founder of Sipwise"
 description: "Pavan Kale’s founder journey, from building prototypes at IIT Bombay to starting Sipwise and shipping its first smart water bottle."
 headline: Hi there, I’m Pavan Kale.
 intro: Thanks for stopping by. I’m the founder of Sipwise. It started with a full bottle on my desk and a habit I kept missing.
-videoIntro: >-
-  I spoke with the Wadhwani Foundation about going from building prototypes at IIT Bombay to putting the first Sipwise bottle in somebody’s hands.
-videoUrl: https://www.youtube.com/watch?v=mq5QkqRmP60
-videoTitle: Pavan Kale on building Sipwise · Wadhwani Foundation
 ---
 
 ## Before Sipwise

@@ -1,5 +1,6 @@
 ---
 title: "What a beehive taught me about building hardware"
+seoTitle: "Beehive Monitoring at IIT Bombay | Pavan Kale"
 description: "My M.Tech thesis at IIT Bombay and the challenge of making a hive monitor useful between visits."
 date: 2026-11-29
 topic: projects

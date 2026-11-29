@@ -1,5 +1,6 @@
 ---
 title: "How Sipwise started"
+seoTitle: "How Sipwise Started at IIT Bombay | Pavan Kale"
 description: "A full bottle, a habit I kept missing, and an idea for the bottle itself."
 date: 2026-11-26
 topic: sipwise

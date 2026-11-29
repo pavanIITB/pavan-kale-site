@@ -11,8 +11,10 @@ cover:
   height: 720
 ---
 
-Holding the first finished Sipwise bottle was a relief. We’d spent months making changes and trying again when something failed. I’d been close enough to the work that I knew how to get around many of its quirks. Someone opening a box at home wouldn’t have that context.
+I remember holding the first finished Sipwise bottle and feeling mostly relieved. Getting there took months of changes and help from people who could see things I’d missed. I’d handled the early versions so often that I’d stopped noticing where we were relying on somebody’s explanation.
 
-Shipping made me think about the ordinary details. Would someone know what the light meant? Could they get started from what came in the box? Would the next bottle behave the same way? A finished bottle gave us somewhere to begin answering those questions. I’m grateful to the people who helped us get it that far.
+The finished bottle made that obvious. I knew why the light came on. Someone opening the box would see a light and have to guess what it meant. I knew how much we’d changed from one version to the next. Somebody else needed the bottle they received to work the first time they tried it.
+
+That was what changed for me when we shipped. I started paying more attention to the few minutes after an ordinary delivery, and to what happens when someone [comes back to the bottle a few days later](../testing-the-whole-product/). The work of building a bottle looked different from that side of the box.
 
 [My LinkedIn post about shipping the first bottle](https://www.linkedin.com/posts/pavan-kale-548871185_foundersjourney-firstproduct-sipwise-activity-7251204555281944577-hUDX)

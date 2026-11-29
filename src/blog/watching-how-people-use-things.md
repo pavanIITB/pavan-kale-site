@@ -11,6 +11,6 @@ cover:
   height: 720
 ---
 
-When I demonstrate the bottle, I know when to point to the light and what to explain. Someone taking it out of the box at home has to work that out as they go.
+When I demonstrate the bottle, I know exactly when to say what the light means. I also know which part of the display I’m looking at. If I explain those things as I go, I miss what somebody would have worked out on their own.
 
-The interesting moments are the little pauses. Where do they look for what to do next? What do they assume the light means? I try to let them get far enough to show me what they expected before I step in.
+I try to let the first few minutes happen. Do they look at the lid or reach for the instructions? When they see a number, do they know what it represents? I’m interested in the pause before they ask me. A pause is often enough to tell us where [the bottle could explain itself better](../testing-the-whole-product/).

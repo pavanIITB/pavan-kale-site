@@ -11,6 +11,6 @@ cover:
   height: 720
 ---
 
-I like hearing how someone actually used the bottle. Where did they put it? What did they expect the light to do? Was there a moment when they had to look for help?
+I like asking where the bottle actually spends the day. Someone might keep it beside their monitor, carry it between rooms, or leave it in a bag. The same reminder can have a very different job in each of those places.
 
-A request for a feature can come out of a very specific experience. A walk through that last use helps me understand what the person was trying to do. Sometimes we can make the step they already took easier.
+If somebody asks for a change, I try to get them to tell me about the last time they wanted it. Were they trying to notice the light, check how much they’d had, or just work out what the bottle was doing? Hearing about that moment lets us [try a smaller change](../turning-feedback-into-a-test/) before we hand them another feature to learn.

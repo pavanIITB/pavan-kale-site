@@ -11,6 +11,8 @@ cover:
   height: 720
 ---
 
-At Sipwise I’ve worked across the electronics and firmware, talked to people using the bottle, and helped pack orders. Moving between those jobs changed what I thought counted as finishing the product. A reminder can work perfectly on the bench and still be confusing to someone opening the box.
+At Sipwise I’ve worked with the people building the electronics and firmware, talked to people using the bottle, and helped pack orders. I used to think of the reminder and the display as things we could check on the bench. That was part of the job. At home, they arrived with a lid to open, a bottle to wash, and a few seconds of somebody’s attention.
 
-I like tests that start with the product as someone receives it. Open it, try it without help, and come back to it several days later. That gets the setup, instructions, and the bottle itself into the same test. It gives the team something specific to improve before [making the next batch](../from-one-unit-to-a-batch/).
+I like a test that begins with the unopened box. Let somebody work out the first fill and see what they think the light means. Come back a few days later and ask whether the cue still makes sense and whether the bottle has found a place in their day. For a model that tracks intake, I want to know what they understand from a quick look at the display.
+
+Those small observations help me connect the work on the hardware with what someone actually experiences. They also give us something specific to check [on the next batch](../from-one-unit-to-a-batch/).

@@ -11,6 +11,6 @@ cover:
   height: 720
 ---
 
-One of the useful early questions at Sipwise was whether I’d notice a light on the bottle while working. I could learn something about that before spending time on a finished enclosure or a full set of features.
+Early on, I could picture a bottle that both reminded me and kept track of what I drank. I still needed an answer to a more basic question. Would I notice a cue from the bottle while I was working?
 
-I try to give a prototype a question like that. It helps me see which parts need to work and which can stay rough. The first version only has to be good enough to learn what to try next.
+That question gave me something to try before I worried about the finished enclosure or the display. I could put a rough version where I usually kept my water and pay attention to what happened. A prototype is most useful to me when I can say what I want to find out before I start building it.

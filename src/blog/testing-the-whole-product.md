@@ -1,5 +1,5 @@
 ---
-title: "What building a physical product has taught me"
+title: "My learning on building a product"
 description: "The use of testing a bottle the way someone receives and lives with it."
 date: 2026-11-26
 topic: sipwise
@@ -14,6 +14,12 @@ thumbnail:
   width: 240
   height: 108
 ---
+
+## Iterations over perfection
+
+Our first product was shit, but it was never meant to be perfect. If I were to build a perfect product, I would still be developing, we would have never reached the market.
+
+As much as what to do, what not to do is also important:
 
 The grey lid on the left is open, with wires poking out. By the picture on the right, the bottle is closed and there’s a graph on the phone. I’m glad we kept the pictures in between. Each time we built something a little more complete, we could ask somebody a question the previous version couldn’t answer.
 

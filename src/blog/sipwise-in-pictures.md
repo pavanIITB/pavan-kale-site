@@ -1,5 +1,5 @@
 ---
-title: "Building Sipwise, in pictures"
+title: "Sipwise Journey"
 description: "From an exposed light ring to a workbench full of lids and a stand people could walk up to."
 date: 2026-11-30
 topic: sipwise

@@ -6,13 +6,6 @@ headline: Hi there, I’m Pavan Kale.
 intro: I’m the founder of Sipwise. Thanks for stopping by. These are a few of the people and places that got me here.
 ---
 
-<figure class="journey-photo" id="friends">
-  <img src="assets/stories/friends.webp" width="1385" height="1039" loading="lazy" alt="A group of friends leaning into the frame for a selfie">
-  <figcaption>A photo with friends from my student years</figcaption>
-</figure>
-
-I like starting with this photo of my friends. So much of what I remember from IIT Bombay happened in company, whether we were trying to get something working or just squeezing everyone into a picture.
-
 <figure class="journey-photo" id="presenting-sipwise">
   <img src="assets/stories/presenting-sipwise.webp" width="800" height="533" loading="lazy" alt="Pavan standing beside a screen with two bottles on the meeting table">
   <figcaption>Talking through Sipwise with bottles on the table</figcaption>
@@ -31,17 +24,19 @@ At M. Prakash Academy, we looked at seven ways to prove Pythagoras’ theorem. W
 
 That’s me on Sameer Hill in 2018. The view still thrills me. Down on campus I found people who liked making things as much as I did, and a workshop where we could try out an idea between classes.
 
-<figure class="journey-photo" id="workshop">
-  <img src="assets/stories/workshop.webp" width="2698" height="1510" loading="lazy" alt="Pavan holding a certificate beside a workbench lined with tools and trophies">
-  <figcaption>A moment in the student workshop</figcaption>
+<figure class="journey-photo" id="doctor-pi">
+  <img src="assets/portfolio/doctor-pi.webp" width="900" height="900" loading="lazy" alt="Pavan working on the Doctor Pi robot">
+  <figcaption>Working on Doctor Pi at IIT Bombay</figcaption>
 </figure>
 
 One of our early projects was [Doctor Pi](blog/doctor-pi-student-robot/), an arm with a camera that we pointed at leaves. When the joints moved, the camera angle changed, and suddenly our neat little test wasn’t so neat. It was a good place to learn how much I’d missed the first time around.
 
-<figure class="journey-photo" id="campus-collage">
-  <img src="assets/stories/campus-collage.webp" width="1385" height="770" loading="lazy" alt="A collage of group photos, a tree and a student writing on a board">
-  <figcaption>A few snapshots of campus life</figcaption>
+<figure class="journey-photo" id="trainer-in-flight">
+  <img src="assets/portfolio/trainer-in-flight.webp" width="788" height="530" loading="lazy" alt="Student-built trainer aircraft in flight">
+  <figcaption>An AeRoVe trainer aircraft in flight</figcaption>
 </figure>
+
+I also worked on controls with [Team AeRoVe](blog/aerove-student-flight-projects/), building and testing trainer aircraft at IIT Bombay.
 
 Later, two friends and I took a [weeding robot to onion farms in Dhule](blog/agriyan/). The farmers had a short window to clear their rows. An afternoon in a workshop could tell us whether the machine moved. To find out whether it helped with that job, we had to take it to the field.
 

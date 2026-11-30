@@ -28,6 +28,6 @@ Moving one joint changed the camera angle. Moving the plant changed the light. O
 
 ## Where the parts meet
 
-Our student robots taught me to pay attention to the places where one person’s work meets another’s. With [Doctor Pi](../doctor-pi-student-robot/), a small change in the arm could change the whole image the software had to read.
+Our student robots taught me to pay attention to the places where one person’s work meets another’s. With Doctor Pi, a small change in the arm could change the whole image the software had to read.
 
 When several things have to work together, I like to try a rough version of the whole system early. The parts can still be unfinished. I want enough of each in place to see what one asks of the next.

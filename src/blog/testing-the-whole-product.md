@@ -39,3 +39,9 @@ Visiting a factory gave me a different view again. Put a row of nominally identi
 </figure>
 
 I wouldn’t call our first bottle perfect. I’m glad we got it into people’s hands while there was still so much we could change. Their experience gave us a much better idea of [what to work on next](../from-one-unit-to-a-batch/).
+
+## Turning feedback into something we can test
+
+Suppose someone tells us the reminder is easy to miss. I’d want to know where the bottle was, what else was happening, and what they noticed first. A bottle tucked behind a laptop is a different test from the same bottle in a bright kitchen.
+
+We can try putting the bottle where the person normally keeps it and see what happens while their attention is elsewhere. Can they tell what the light means when they do see it? That’s a small experiment we can run before deciding what to change. It gives the team something more concrete to discuss than whether the reminder is bright enough in the workshop.

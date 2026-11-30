@@ -15,7 +15,7 @@ These days there’s usually a bottle on the table when I’m explaining what I 
 
 ## Before there was a bottle
 
-At M. Prakash Academy, we looked at seven ways to prove Pythagoras’ theorem. We already knew the answer and there was still something worth figuring out. I owe quite a bit of that curiosity to [my teachers and my parents](blog/where-curiosity-started/).
+At M. Prakash Academy, we looked at seven ways to prove Pythagoras’ theorem. We already knew the answer and there was still something worth figuring out. I owe quite a bit of that curiosity to [my teachers and my parents](blog/what-iit-bombay-gave-me/#where-my-curiosity-started).
 
 <figure class="journey-photo" id="sameer-hill">
   <img src="assets/stories/sameer-hill.webp" width="1385" height="778" loading="lazy" alt="Pavan looking out over the IIT Bombay campus from a hill, arms stretched wide">
@@ -56,7 +56,7 @@ I skipped campus placements and kept working on the bottle after graduation. I d
   <figcaption>Painting during my student years. Photo by Kaladarshan.</figcaption>
 </figure>
 
-I took my sketchbooks with me, too. I painted as a student, and I still like how quickly somebody can point at a drawing and show me where I’ve lost them. One of my [early bottle sketches](blog/sketching-before-building/) was just three pictures on a page. Outside work, I also love getting out for a trek.
+I took my sketchbooks with me, too. I painted as a student, and I still like how quickly somebody can point at a drawing and show me where I’ve lost them. One of my [early bottle sketches](blog/starting-with-a-personal-problem/) was just three pictures on a page. Outside work, I also love getting out for a trek.
 
 ## Sipwise today
 

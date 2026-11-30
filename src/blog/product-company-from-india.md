@@ -4,15 +4,19 @@ description: "What I hope Sipwise can learn by making one everyday object well."
 date: 2026-11-29
 topic: sipwise
 cover:
-  image: /assets/portfolio/sipwise-bottles.webp
-  alt: "Coral, cream, and blue Sipwise bottles arranged side by side"
-  caption: "Sipwise bottles in three colours"
-  width: 900
-  height: 720
+  image: "/assets/stories/speaking.webp"
+  alt: "Pavan speaking at a lectern with CiiA on the front"
+  caption: "Sharing the idea behind Sipwise"
+  width: 1968
+  height: 1312
+thumbnail:
+  image: /assets/stories/thumbs/speaking.webp
+  width: 240
+  height: 160
 ---
 
-I’d like to build a product company from India that makes familiar things a little better to live with. For us, the bottle is where I’ve had to learn what that actually takes.
+On our office wall I wrote, “We strive to become the best product innovation company in the world.” It’s a very big sentence to have looking over your shoulder when you’re trying to get a bottle lid right. I put it there because I want us to build a product company from India that pays close attention to things people use every day.
 
-The electronics get a lot of attention while we’re building. The person carrying it every day will also notice how the lid feels, whether the display makes sense at a glance, and whether the bottle is easy to wash. I want the reminder to earn its place alongside those ordinary things. A reusable bottle only gets to be useful for a long time if someone still reaches for it.
+A bottle has been a good place to learn. Somebody who picks one up in a shop can turn it in their hands, take the lid off, or decide in a few seconds that it won’t fit in their bag. They get to make up their own mind about the details I’ve spent months thinking about. I like that about building a physical thing.
 
-I’d like to bring that kind of attention to other things we make over time. Right now, [what happens after someone takes a bottle home](../testing-the-whole-product/) still gives us plenty to learn.
+I hope we earn the chance to bring that care to other products. For now the question I can actually answer is a smaller one. What can we change on this bottle that someone will still appreciate a month after they’ve bought it?

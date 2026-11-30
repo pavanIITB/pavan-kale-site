@@ -4,15 +4,29 @@ description: "Making room for projects, classmates, and questions outside my deg
 date: 2026-11-29
 topic: iit
 cover:
-  image: /assets/portfolio/iit-bombay-graduation.webp
-  alt: "Pavan wearing an IIT Bombay graduation stole"
-  caption: "Graduation at IIT Bombay"
-  width: 900
-  height: 720
+  image: "/assets/stories/workshop.webp"
+  alt: "Pavan holding a certificate beside a workbench lined with tools and trophies"
+  caption: "A moment in the student workshop"
+  width: 2698
+  height: 1510
+thumbnail:
+  image: /assets/stories/thumbs/workshop.webp
+  width: 240
+  height: 134
 ---
 
-I graduated from IIT Bombay in 2023 with a dual degree in metallurgical engineering and materials science and electrical engineering, with a minor in entrepreneurship. The degree let me move between materials, electronics, and questions about how a product finds its way to people.
+If I had to pick one thing IIT Bombay gave me, it would be rigour. A classmate asking “How do you know?” could send me all the way back to the bench. Having people around who would ask that question, then stick around to help answer it, was a privilege.
 
-I learned a lot from the people building things around me. I could take a half-working circuit or an idea for a test to somebody who saw a problem I’d missed. The time I spent on [aircraft](../aerove-student-flight-projects/), [a farm robot](../agriyan/), and [my thesis](../beehive-monitoring-thesis/) gave me practice asking for that help.
+<figure class="journey-photo">
+  <img src="../../assets/stories/led-matrix.webp" width="1385" height="1039" loading="lazy" alt="An LED grid glowing on a wired breadboard">
+  <figcaption>My student LED matrix project</figcaption>
+</figure>
 
-I still do this. If someone has spent years on a problem I’m just meeting, I try to ask them a specific question and listen to the whole answer.
+This little grid is eight lights wide. I used it to build [Snake at an Arduino makerthon](../tiny-led-snake-game/). I could hand the game to somebody and watch a missed turn happen. With a student aircraft the feedback took longer, and with my [thesis hive](../beehive-monitoring-thesis/) I had to think about what a record would mean days later. The evidence looked different each time.
+
+<figure class="journey-photo">
+  <img src="../../assets/stories/campus-collage.webp" width="1385" height="770" loading="lazy" alt="A collage of group photos, a tree and a student writing on a board">
+  <figcaption>A few snapshots of campus life</figcaption>
+</figure>
+
+I graduated in 2023 after studying materials and electrical engineering, with a minor in entrepreneurship. Looking at the campus photos, I remember how much of the education happened between the things on the timetable.

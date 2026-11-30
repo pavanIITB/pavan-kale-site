@@ -4,13 +4,19 @@ description: "Starting with what happened the last time they used the bottle."
 date: 2026-11-26
 topic: notes
 cover:
-  image: /assets/portfolio/sipwise-classic.webp
-  alt: "A black Sipwise Classic bottle and its illuminated display"
-  caption: "The Sipwise Classic today"
-  width: 900
-  height: 720
+  image: "/assets/stories/sipwise-stand.webp"
+  alt: "Pavan and a colleague at a Sipwise stand with bottles on the table"
+  caption: "At the Sipwise stand"
+  width: 1385
+  height: 922
+thumbnail:
+  image: /assets/stories/thumbs/sipwise-stand.webp
+  width: 240
+  height: 160
 ---
 
-I like asking where the bottle actually spends the day. Someone might keep it beside their monitor, carry it between rooms, or leave it in a bag. The same reminder can have a very different job in each of those places.
+At a stand like this, the poster tells people what we’ve built. The conversation gives me a chance to find out how they’d actually use it. One of my favourite responses has been someone recognising the problem straight away and asking how much the bottle costs.
 
-If somebody asks for a change, I try to get them to tell me about the last time they wanted it. Were they trying to notice the light, check how much they’d had, or just work out what the bottle was doing? Hearing about that moment lets us [try a smaller change](../turning-feedback-into-a-test/) before we hand them another feature to learn.
+The question I like to ask in return is where their water was yesterday afternoon. A bottle beside a monitor and one zipped inside a bag could have the same reminder and do very different jobs. It’s much easier to talk about the last time someone missed a drink than to ask them to predict a whole new habit.
+
+When someone suggests a change, I try to stay with that part of the conversation a little longer. Where were they? What were they doing? What would they have wanted the bottle to do then?

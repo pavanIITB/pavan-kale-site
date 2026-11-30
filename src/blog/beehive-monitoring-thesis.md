@@ -4,36 +4,30 @@ seoTitle: "Beehive Monitoring at IIT Bombay | Pavan Kale"
 description: "My M.Tech thesis at IIT Bombay and the challenge of making a hive monitor useful between visits."
 date: 2026-11-29
 topic: projects
+cover:
+  image: "/assets/stories/hive-monitor.webp"
+  alt: "A pale wooden hive on a metal stand, with a small electronics enclosure and cables fixed to the side"
+  caption: "The monitored hive from my M.Tech project"
+  width: 867
+  height: 1156
 thumbnail:
-  image: /assets/beekeeping/hive-inspection.webp
-  width: 900
-  height: 720
+  image: /assets/stories/thumbs/hive-monitor.webp
+  width: 240
+  height: 320
 ---
 
-A beekeeper can open a hive and see what’s happening at that moment. I was interested in the time between those visits. What could we leave with the hive that would keep a record, and what would that record tell someone when they came back? That was the question behind my M.Tech thesis at IIT Bombay.
+Look at the pale box on the front of the hive. A cable loops down below the metal stand, and the trees carry on behind it. Of all the pictures from my M.Tech project at IIT Bombay, this one explains the work best. Everything I helped build had to live here, in the stretch of time between one visit and the next.
 
-<figure class="journey-photo">
-  <img src="../../assets/beekeeping/hive-inspection.webp" width="900" height="720" loading="lazy" alt="A beekeeper in gloves lifts a wooden frame covered with bees from a hive">
-  <figcaption>A beekeeper inspecting a frame. Illustrative photo by Alabama Extension. <a href="https://commons.wikimedia.org/wiki/File:Beekeeper_Inspecting_the_Hive.jpg">Source (CC0)</a></figcaption>
-</figure>
+## Coming back to a hive
 
-## Getting off the bench
+A beekeeper opening a hive has an advantage I used to take for granted at my workbench. They’re there. They can look again, get closer, or notice something nobody thought to record. I was interested in what a beekeeper could learn when they came back. Could a monitor leave them a useful account of the time they’d been away?
 
-I led the hardware work and collaborated on the software and field deployment. I’d spent much of college around [student robots](../doctor-pi-student-robot/), where a short test could tell us a lot. You could watch a joint move, see where it got stuck, and go back to the bench with something to try. With a hive monitor, the important stretch was the one nobody stood around to watch.
+I led the hardware work and collaborated on the software and field deployment. On [Doctor Pi](../doctor-pi-student-robot/) I could move a joint and see immediately what the camera saw. I’d learned to debug with the thing in front of me. Here I had to imagine arriving much later, with none of the context I’d had when I left.
 
-That made me think differently about what it meant for the device to work. On the bench, I could see what had just happened and check the reading straight away. In the field, someone might look back much later. Could they tell when the last observation had been made? If part of the record was missing, would they know what they could still rely on? Those became hardware questions as much as software questions.
+## What the photograph brought home
 
-## Giving someone a record they can use
+On a bench, the enclosure, its connections and the readings can feel like separate jobs. Look at them on the side of that hive and they become one job again. Someone will need to reach the box. Someone will need to know whether it’s still recording. And someone looking over a quiet stretch of readings needs to be able to ask whether the hive was quiet or the observations stopped.
 
-Working across the project meant thinking past the point where the device produced a reading. Someone had to make sense of it later. A quiet-looking stretch on a screen could leave them wondering whether the hive had been quiet or the monitor had stopped recording. The people working on the software needed to account for that uncertainty, and my side of the work had to give them enough to do it.
+That last question has stayed with me. Getting a reading was satisfying. Making it possible for somebody else to judge what they could reasonably take from a sequence of readings was a harder problem. Working with people on the software and in the field helped me see where my part of the project ended too early.
 
-<figure class="journey-photo">
-  <img src="../../assets/beekeeping/hive-entrance.webp" width="900" height="720" loading="lazy" alt="Honey bees gathered on the landing board just outside a hive entrance">
-  <figcaption>Honey bees at a hive entrance. Illustrative photo by Ken Thomas. <a href="https://commons.wikimedia.org/wiki/File:Honeybees-27527-1.jpg">Source (public domain)</a></figcaption>
-</figure>
-
-Field deployment also made the ordinary questions harder to put off. Where could we put the hardware so someone could still get to it? Who would notice if it needed attention? An answer that’s fine for a short demonstration can leave a lot of work for the person who has to come back to the device later. I was grateful to work with people who were thinking about that handoff from their side of the project.
-
-## What I took with me
-
-At Sipwise, I think about that handoff when [someone opens a bottle for the first time](../watching-how-people-use-things/). I know the bottle well enough to explain what it’s doing. The person using it has only what came in the box and what the bottle tells them. The hive project got me into the habit of thinking about that person earlier. I try to picture what they’ll see once I’ve left, and what they’ll be able to work out on their own.
+I sometimes think about that little box when we put a Sipwise bottle in someone’s hands. I know what its lights mean because I helped build it. What can the person standing there work out after I’ve gone?

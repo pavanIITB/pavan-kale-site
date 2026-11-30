@@ -3,45 +3,38 @@ layout: home.njk
 seoTitle: "Pavan Kale | Founder of Sipwise"
 description: "Pavan Kale’s founder journey, from building prototypes at IIT Bombay to starting Sipwise and shipping its first smart water bottle."
 headline: Hi there, I’m Pavan Kale.
-intro: Thanks for stopping by. I’m the founder of Sipwise. It started with a full bottle on my desk and a habit I kept missing.
+intro: I’m the founder of Sipwise. Thanks for stopping by. One of the things I’ve kept from my student days is a photo of the yellow note that started it all.
 ---
 
-## Before Sipwise
+## How I got here
 
-I studied materials science and electrical engineering at IIT Bombay. I liked the workshop because it gave me a quick way to find out what I’d misunderstood. When we built [Doctor Pi](blog/doctor-pi-student-robot/), a small robot that looked for spots on leaves, I learned how much could change once the camera and arm had to work together.
-
-<figure class="journey-photo">
-  <img src="assets/portfolio/doctor-pi.jpg" width="900" height="900" loading="lazy" alt="Pavan working on the Doctor Pi robot">
-  <figcaption>Working on Doctor Pi at IIT Bombay</figcaption>
-</figure>
-
-I started thinking about what happened after the workshop when two friends and I started [Agriyan](blog/agriyan/). On onion farms in Dhule, we’d seen how hard it could be to find people to weed during the short window when it needed doing. We thought a small robot might help. In the field, a row could look different from the last one, and dust found its way into places we hadn’t thought much about. We wound down Agriyan, but I took a question from it that I still use. What would this have to do on an ordinary day for someone to keep using it?
-
-## From a full bottle to a first product
-
-I found another version of that question at my desk. I’d sit down to work with a full bottle beside me and forget about it for hours. I’d tried alerts on my phone. I could dismiss one in a second and go back to what I was doing. Seeing a bottle that showed the temperature made me wonder whether the bottle could do something I’d actually find useful. [Could it remind me to drink?](blog/starting-with-a-personal-problem/)
-
-I started prototyping at IIT Bombay. The first thing I wanted to know was whether I’d notice the reminder while I was busy with something else. It was a small enough question to try. When I graduated in 2023, I skipped campus placements and decided to keep working on it.
+At M. Prakash Academy, we looked at seven ways to prove Pythagoras’ theorem. The part I loved was that we already knew the answer and there was still something worth figuring out. I owe quite a bit of that curiosity to [my teachers and my parents](blog/where-curiosity-started/).
 
 <figure class="journey-photo">
-  <img src="assets/portfolio/iit-bombay-graduation.webp" width="900" height="720" loading="lazy" alt="Pavan wearing an IIT Bombay graduation stole">
-  <figcaption>Graduation at IIT Bombay, 2023</figcaption>
+  <img src="assets/stories/sameer-hill.webp" width="1385" height="778" loading="lazy" alt="Pavan looking out over the IIT Bombay campus from a hill, arms stretched wide">
+  <figcaption>Sameer Hill, IIT Bombay, 2018</figcaption>
 </figure>
 
-[Shipping the first bottle](blog/shipping-the-first-sipwise-bottle/) took months of changes and a lot of help. By then, I knew the prototype well enough to work around its quirks. The person opening a box at home would have only the bottle and what we’d put in the box. I started thinking more about those first few minutes, and about whether someone would still be reaching for it a week later. Those questions keep coming up in the work we do at Sipwise today.
+That’s me in 2018, looking out from Sameer Hill. The view still thrills me. Down on campus at IIT Bombay, I found people who liked making things as much as I did. We built an arm that could point a camera at a leaf. Later, two friends and I took a [weeding robot to onion farms in Dhule](blog/agriyan/). The farmers had a short window to clear their rows. I began to understand how little a successful afternoon in the workshop told us about the job we’d taken on.
+
+## The note above my desk
 
 <figure class="journey-photo">
-  <img src="assets/portfolio/sipwise-bottles.webp" width="900" height="720" loading="lazy" alt="Coral, cream, and blue Sipwise bottles arranged side by side">
-  <figcaption>Sipwise bottles in three colours</figcaption>
+  <img src="assets/stories/desk-reminder.webp" width="1385" height="1039" loading="lazy" alt="A handwritten reminder to drink water above a desk covered in drawings">
+  <figcaption>The little yellow note above my desk says “DRINK WATER!”</figcaption>
 </figure>
 
-## What I’m learning now
+I kept track of workouts and expenses. Drinking the water sitting right beside me somehow needed its own sign. Eventually the yellow note became as easy to overlook as a phone alert. Then I saw a bottle that displayed the temperature of the water. What I wanted to know was how much I’d drunk. Better still, could the bottle catch my attention while there was still time to do something about it?
 
-Early on, if something needed doing, I’d usually try to do it myself. As more people joined Sipwise, I saw how easily that habit could get in their way. I’m still [learning to give people room to own their work](blog/what-i-look-for-when-hiring/). Often what they need from me is the reason a decision matters and a chance to make it themselves.
+I started asking people how they remembered to drink during the day. By June 2023, I was drawing the first app screens in Figma. When I graduated that year, I skipped campus placements to keep working on [what became Sipwise](blog/starting-with-a-personal-problem/). My family backed that choice. I’m grateful they did.
 
-Outside work, I like to run, hike, and [sketch](blog/sketching-before-building/). I painted at IIT Bombay, too. I still like showing someone an unfinished drawing and seeing where their eye goes before I say what I meant them to see.
+## Building it together
 
 <figure class="journey-photo">
-  <img src="assets/portfolio/warli-art.jpg" width="900" height="675" loading="lazy" alt="A Warli-style painting of figures and trees arranged in a circle">
-  <figcaption>A Warli-style painting from my student portfolio</figcaption>
+  <img src="assets/stories/working-on-lids.webp" width="1385" height="1846" loading="lazy" alt="Pavan in gloves working on an open bottle lid with several boards beside him">
+  <figcaption>Working on the bottle lids at the electronics bench</figcaption>
 </figure>
+
+For a while I could go from working on a circuit to packing a shipment in the same day. I knew every little quirk of the lid in my hand. Making a batch meant someone else had to be able to assemble it, and the person opening the box had to understand it without me. Some of my favourite [photos from building Sipwise](blog/sipwise-in-pictures/) are of the people doing that work.
+
+These days I’m trying to get better at stepping back. It’s much easier to see what someone makes of the bottle if I let them pick it up before I start explaining it. Outside work, I like trekking and painting. I’ve kept [a few sketches here](blog/sketching-before-building/), too.

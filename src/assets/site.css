@@ -217,6 +217,13 @@ strong, b, th { font-weight: 600; }
   background: var(--line);
 }
 
+.journey-photo img[src*="assets/stories/"] {
+  aspect-ratio: auto;
+  max-height: 78svh;
+  width: auto;
+  max-width: 100%;
+}
+
 .journey-photo figcaption { margin-top: .35rem; }
 
 .prose pre {

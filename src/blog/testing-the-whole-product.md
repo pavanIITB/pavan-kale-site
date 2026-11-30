@@ -4,15 +4,26 @@ description: "The use of testing a bottle the way someone receives and lives wit
 date: 2026-11-26
 topic: sipwise
 cover:
-  image: /assets/portfolio/sipwise-classic.webp
-  alt: "A black Sipwise Classic bottle and its illuminated display"
-  caption: "The Sipwise Classic today"
-  width: 900
-  height: 720
+  image: "/assets/stories/bottle-iterations.webp"
+  alt: "A collage of open bottle lids, circuit boards, light rings and a bottle beside a phone"
+  caption: "Several iterations of the Sipwise lid and reminder"
+  width: 2696
+  height: 1212
+thumbnail:
+  image: /assets/stories/thumbs/bottle-iterations.webp
+  width: 240
+  height: 108
 ---
 
-At Sipwise I’ve worked with the people building the electronics and firmware, talked to people using the bottle, and helped pack orders. I used to think of the reminder and the display as things we could check on the bench. That was part of the job. At home, they arrived with a lid to open, a bottle to wash, and a few seconds of somebody’s attention.
+The grey lid on the left is open, with wires poking out. By the picture on the right, the bottle is closed and there’s a graph on the phone. I’m glad we kept the pictures in between. Each time we built something a little more complete, we could ask somebody a question the previous version couldn’t answer.
 
-I like a test that begins with the unopened box. Let somebody work out the first fill and see what they think the light means. Come back a few days later and ask whether the cue still makes sense and whether the bottle has found a place in their day. For a model that tracks intake, I want to know what they understand from a quick look at the display.
+One early question was whether I’d notice the reminder while I was working. Later I wanted to know if someone opening the box would understand the light without my help. I could have spent months refining the enclosure and still learned very little about either of those things.
 
-Those small observations help me connect the work on the hardware with what someone actually experiences. They also give us something specific to check [on the next batch](../from-one-unit-to-a-batch/).
+<figure class="journey-photo">
+  <img src="../../assets/stories/factory-slide.webp" width="1385" height="757" loading="lazy" alt="A presentation slide showing factory visits and rows of parts">
+  <figcaption>A slide from my product notes about getting out of the office</figcaption>
+</figure>
+
+Visiting a factory gave me a different view again. Put a row of nominally identical parts on the table and you start asking what happens when one of them fits a little differently. I found it easier to understand that standing beside the work than looking at one good sample back at my desk.
+
+I wouldn’t call our first bottle perfect. I’m glad we got it into people’s hands while there was still so much we could change. Their experience gave us a much better idea of [what to work on next](../from-one-unit-to-a-batch/).

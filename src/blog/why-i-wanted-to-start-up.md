@@ -4,13 +4,24 @@ description: "How a student venture and a persistent product idea shaped my choi
 date: 2026-11-29
 topic: iit
 cover:
-  image: /assets/portfolio/iit-bombay-talk.webp
-  alt: "Pavan standing beside a presentation screen in a classroom"
-  caption: "A conversation with final-year students at IIT Bombay"
+  image: "/assets/stories/commencement.webp"
+  alt: "Pavan on stage in a blue stole beneath the IIT Bombay commencement banner"
+  caption: "IIT Bombay commencement, 2023"
   width: 900
-  height: 720
+  height: 1600
+thumbnail:
+  image: /assets/stories/thumbs/commencement.webp
+  width: 180
+  height: 320
 ---
 
-When I graduated in 2023, I chose to skip campus placements and give Sipwise a try. I’d already spent time around prototypes, competitions, and a student venture. I wanted to find out what happened when I had to keep going after the demo and answer for the product in someone else’s hands.
+At commencement in 2023 I knew what I wanted to do the next morning. The bottle I’d started working on at IIT Bombay still needed a great deal of work. I’d decided to skip campus placements and give it that time.
 
-[Agriyan](../agriyan/) had shown me how much sits around a working prototype. People have to be able to try it, use it in their own setting, and get help when something goes wrong. That part of the work interested me, even though I had little experience with it. Starting Sipwise gave me a chance to learn it close up.
+I’d had a little experience of starting something with friends. With [Agriyan](../agriyan/), we’d taken a machine out to onion farms and found out what we’d overlooked. Winding it down left me wanting another chance to work through that gap between an idea that interested me and a product someone else could count on.
+
+<figure class="journey-photo">
+  <img src="../../assets/stories/friends.webp" width="1385" height="1039" loading="lazy" alt="A group of friends leaning into the frame for a selfie">
+  <figcaption>A photo with friends from my student years</figcaption>
+</figure>
+
+I’m grateful to the friends I built things with and to my family for backing me. The uncertain part of that choice tends to make a better story afterwards. At the time, what made it manageable was having people in my corner and a very specific thing to get back to.

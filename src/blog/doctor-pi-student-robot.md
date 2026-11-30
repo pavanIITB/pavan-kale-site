@@ -4,13 +4,24 @@ description: "A first-year plant inspection robot and a lesson in starting small
 date: 2026-11-27
 topic: projects
 cover:
-  image: /assets/portfolio/doctor-pi.jpg
-  alt: "Pavan working on the Doctor Pi robot"
-  caption: "Working on Doctor Pi at IIT Bombay"
-  width: 900
-  height: 900
+  image: "/assets/stories/doctor-pi-arm.webp"
+  alt: "A jointed robot arm reaching over a potted plant on the workbench"
+  caption: "Doctor Pi with a plant on the bench"
+  width: 1385
+  height: 1846
+thumbnail:
+  image: /assets/stories/thumbs/doctor-pi-arm.webp
+  width: 240
+  height: 320
 ---
 
-At IIT Bombay, a few of us built a robot to look for visible spots on leaves. We put a camera on a five-axis arm, mounted it on a small wheeled base, and tried to flag yellow spots in the video. We were working with the plants we could find nearby. A yellow spot was something the camera could see, and we left the question of what caused it open.
+The plant on the bench was a patient test subject. A few of us at IIT Bombay had fitted a camera to a five-axis arm on a wheeled base. We wanted to point it at a leaf and pick out a visible yellow spot. Calling it Doctor Pi was more ambitious than anything we could actually diagnose.
 
-The arm, camera, and code each made sense on their own. Once we put them together, the view could change with the angle of a joint or the light in the room. If I did it again, I’d start with a camera that stays still and see how much we could learn from the image before building the arm.
+<figure class="journey-photo">
+  <img src="../../assets/stories/doctor-pi-camera.webp" width="606" height="606" loading="lazy" alt="Camera test showing coloured rectangles around two faces and their eyes">
+  <figcaption>Testing face and eye detection during the Doctor Pi project</figcaption>
+</figure>
+
+Here’s a detour from the same project folder. The camera has drawn boxes around our faces and eyes. I like that picture because you can see straight away what the camera picked up. With a leaf, even agreeing on what counted as a spot took more care.
+
+Moving one joint changed the camera angle. Moving the plant changed the light. Once we’d put the whole robot together, several things could explain the same change in the image. If I were doing it again, I’d spend longer with a fixed camera and one leaf before I let the arm move. It took building the complicated version for me to appreciate the simple test.

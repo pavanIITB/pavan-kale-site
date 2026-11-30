@@ -5,17 +5,28 @@ description: "A full bottle, a habit I kept missing, and an idea for the bottle 
 date: 2026-11-26
 topic: sipwise
 cover:
-  image: /assets/portfolio/sipwise-classic.webp
-  alt: "A black Sipwise Classic bottle and its illuminated display"
-  caption: "The Sipwise Classic today"
-  width: 900
-  height: 720
+  image: "/assets/stories/desk-reminder.webp"
+  alt: "A handwritten reminder to drink water above a desk covered in drawings"
+  caption: "The little yellow note above my desk says “DRINK WATER!”"
+  width: 1385
+  height: 1039
+thumbnail:
+  image: /assets/stories/thumbs/desk-reminder.webp
+  width: 240
+  height: 180
 ---
 
-At IIT Bombay I was the sort of person who liked keeping track of things. Water was the habit I couldn’t get to stick. There were days when I worked for hours with a full bottle beside me. I tried phone reminders, but clearing an alert was easier than stopping what I was doing. Logging each drink meant taking out my phone again for something that otherwise took a few seconds.
+If you look just above the papers, there’s a small yellow note with a drawing of a bottle and the words “DRINK WATER!” That was my first hydration reminder. I’d sit down with a full bottle and get up hours later with most of it still there.
 
-Then I saw a bottle that could display the temperature. That shifted where I was looking for an answer. The bottle already went everywhere the water did. What if a reminder could come from there? And if I wanted to know how much I’d had, what if the bottle could keep that record for me?
+I liked tracking things, so I tried the apps. They asked me to log the drink I’d just taken and sent notifications I could clear without reaching for the water. A bottle with a temperature display gave me a different idea. The electronics were already travelling with the water. Could the bottle tell me something I cared about, or give me a nudge right where I needed it?
 
-I started prototyping while I was still at IIT Bombay. The first question I wanted to answer was small. [Would I notice the bottle during a normal workday?](../designing-for-a-daily-habit/) It gave me a place to start before I knew what the finished product would look like.
+<figure class="journey-photo">
+  <img src="../../assets/stories/bottle-sketch.webp" width="1385" height="570" loading="lazy" alt="Three pencil sketches labelled Blink, Drink and Sync">
+  <figcaption>Blink, drink, sync. An early sketch of how the bottle might work.</figcaption>
+</figure>
+
+I drew it in three little pictures. The lid blinks, someone takes a drink, and the bottle syncs. There were plenty of gaps in that drawing. The one I needed to fill first was whether anybody else wanted to use it that way. Entrepreneurship classes and GDC Incubate at IIT Bombay had given me a good reason to ask people about the problem before I got carried away with the hardware.
+
+When I graduated in 2023, I chose to keep going. The sticky note makes me smile now. Before there was a company, there was a person at a desk who could draw himself a perfectly legible instruction and still forget to follow it.
 
 [My early introduction to Sipwise](https://www.linkedin.com/posts/pavan-kale-548871185_sipwise-intro-video-activity-7170703765241479171-WgHw)

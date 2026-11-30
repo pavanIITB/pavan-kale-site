@@ -4,17 +4,21 @@ description: "An everyday object that can make a small habit easier."
 date: 2026-11-29
 topic: sipwise
 cover:
-  image: /assets/portfolio/sipwise-bottles.webp
-  alt: "Coral, cream, and blue Sipwise bottles arranged side by side"
-  caption: "Sipwise bottles in three colours"
-  width: 900
-  height: 720
+  image: "/assets/stories/bottle-at-desk.webp"
+  alt: "A blue bottle lit around the lid, beside a person working at a laptop"
+  caption: "The reminder where I first wanted it, beside a laptop"
+  width: 1385
+  height: 929
+thumbnail:
+  image: /assets/stories/thumbs/bottle-at-desk.webp
+  width: 240
+  height: 161
 ---
 
-I’m building Sipwise because the habit I kept missing was such a small one. I knew I wanted to drink water more regularly. During a busy day it would still slip my mind. I wanted a bottle that could lend me a bit of attention at the right moment.
+I used to reach for my phone to record a drink, get distracted by something on the screen and put it down again. Sometimes I’d forget whether I’d logged it. Making a habit of recording water was turning into a bigger job than drinking it.
 
-That has turned into two different questions for us. Some people just want a reminder. Others want to glance at the bottle and see how much they’ve had without keeping a separate log. The Lite is built around the reminder. The Classic also tracks intake and shows it on the bottle. I like that both start with a bottle you can use in the ordinary way.
+The blue bottle in the photo puts a little light beside the water while somebody is working. That’s the idea behind Sipwise Lite. The Classic also keeps track of intake and shows it on the bottle. Some people care about that record. For others, a nudge they can see out of the corner of an eye is enough.
 
-I think about what someone does after the first week. Do they still pick it up when they leave the house? Can they rinse and refill it easily? Does the cue fit into their day? Those are modest questions, and I’d like us to get better at answering them.
+I think of Sipwise as a product company learning from one everyday object. The test I keep coming back to is whether somebody who has stopped thinking of it as a new gadget still rinses it, fills it and takes it along tomorrow.
 
 [Sipwise Lite](https://sipwise.store/products/sipwise-lite) · [Sipwise Classic](https://sipwise.store/products/sipwise-classic)

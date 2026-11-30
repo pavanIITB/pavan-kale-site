@@ -4,13 +4,19 @@ description: "A way to move an idea from conversation into a test."
 date: 2026-11-29
 topic: team
 cover:
-  image: /assets/portfolio/iit-bombay-talk.webp
-  alt: "Pavan standing beside a presentation screen in a classroom"
-  caption: "A conversation with final-year students at IIT Bombay"
-  width: 900
-  height: 720
+  image: "/assets/stories/light-ring.webp"
+  alt: "Wires running from a battery to an exposed circular board glowing pink"
+  caption: "An early reminder prototype on the bench"
+  width: 1385
+  height: 1846
+thumbnail:
+  image: /assets/stories/thumbs/light-ring.webp
+  width: 240
+  height: 320
 ---
 
-It’s easy for me to spend too long talking through ideas. The first sketch or rough build gives somebody else a chance to show me what I’ve missed. I can usually get further with one of those than with another round of trying to picture the finished thing.
+Somebody once suggested that people who enjoy coming up with ideas should pair up with people who enjoy getting things done. I’ve thought about it often since. I can happily spend an afternoon talking about how a bottle ought to behave. A teammate asking to see the light come on gives that conversation a very useful deadline.
 
-[Agriyan](../agriyan/) helped me see how much changes when you leave the workshop. At Sipwise, the same thing can happen when someone tries a bottle without anybody there to explain the light. I try to ask what small piece of the idea we can put in front of someone this week, and what we’d learn if it fell flat.
+The exposed ring in this photo is enough to try something. I can leave it on a desk, turn to another task, and see whether I notice it. Somebody else can look at the exact same setup and ask a question I’d never thought of.
+
+I like a team where those two people can find each other early, and swap jobs when it helps. A sketch gives the person at the bench something to question. A working light gives the person with the sketch a reason to pick up the pencil again.

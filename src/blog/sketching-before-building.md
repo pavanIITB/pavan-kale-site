@@ -4,13 +4,24 @@ description: "A way to share an idea while it’s easy to change."
 date: 2026-11-26
 topic: notes
 cover:
-  image: /assets/portfolio/warli-art.jpg
-  alt: "A Warli-style painting with figures and trees around a circle"
-  caption: "A Warli-style painting from my student portfolio"
-  width: 900
-  height: 675
+  image: "/assets/stories/painting.webp"
+  alt: "Pavan crouching with a brush and a small jar of paint"
+  caption: "Painting during my student years. Photo by Kaladarshan."
+  width: 720
+  height: 1080
+thumbnail:
+  image: /assets/stories/thumbs/painting.webp
+  width: 213
+  height: 320
 ---
 
-I like drawing an idea by hand before it gets too settled. It helps me notice which parts I can explain and which ones I’ve only imagined would fit together.
+I spent some of my student years crouched over drawings with a brush in my hand. I still like the moment when somebody stops to look. They tend to notice a detail I hadn’t realised I’d made important.
 
-I used to make time for painting as a student, too. I like watching what someone notices first in a page or a picture. With a product sketch, their first question often points to something I’ve been taking for granted.
+<figure class="journey-photo">
+  <img src="../../assets/stories/bottle-sketch.webp" width="1385" height="570" loading="lazy" alt="Three pencil sketches labelled Blink, Drink and Sync">
+  <figcaption>Blink, drink, sync. An early sketch of how the bottle might work.</figcaption>
+</figure>
+
+This little Sipwise sketch doesn’t have to be much to be useful. There’s a light on a bottle, a person tilting it for a drink, and a phone. I can hand that page across a table and ask someone what they think happens between the first picture and the last.
+
+A pencil makes it easy for the next person to change the idea. That’s often what I want from a drawing, particularly while the product is still taking shape.

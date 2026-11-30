@@ -5,7 +5,14 @@ date: 2026-11-30
 topic: team
 ---
 
-The bottles were on the meeting table in [the photo on my homepage](../../#presenting-sipwise). Earlier in the process I might have had one of those lids open in front of me. At a presentation I needed to put it back together, close the laptop if necessary, and explain why anybody might want the thing.
+<figure class="journey-photo" id="presenting-sipwise">
+  <img src="../../assets/stories/presenting-sipwise.webp" width="800" height="533" loading="lazy" alt="Pavan standing beside a screen with two bottles on the meeting table">
+  <figcaption>Talking through Sipwise with bottles on the table</figcaption>
+</figure>
+
+These days there’s usually a bottle on the table when I’m explaining what I do. In this photo there are two. Before I had anything to show people at a meeting, there was a yellow note above my desk reminding me to drink water. It took a few years to get from one picture to the other.
+
+Earlier in the process I might have had one of those lids open in front of me. At a presentation I needed to put it back together, close the laptop if necessary, and explain why anybody might want the thing.
 
 Moving between circuits, design, packing and talking to customers suited me. A question in one place often showed me something I’d missed in another. It could also fool me into thinking that because I understood the problem, I was the right person to solve it.
 

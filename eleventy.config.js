@@ -35,7 +35,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("posts", (collection) =>
     collection
       .getFilteredByGlob("src/blog/*.md")
-      .filter((post) => !post.data.draft)
+      .filter((post) => !post.data.draft && !post.data.mergedInto)
       .reverse()
   );
 

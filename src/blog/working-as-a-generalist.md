@@ -1,21 +1,11 @@
 ---
-title: "What being a generalist has meant at Sipwise"
+title: "Generalist and Specialist"
 description: "How working on circuits, packing boxes and explaining a bottle changed the way I work with specialists."
 date: 2026-11-30
 topic: team
-cover:
-  image: "/assets/stories/presenting-sipwise.webp"
-  alt: "Pavan standing beside a screen with two bottles on the meeting table"
-  caption: "Talking through Sipwise with bottles on the table"
-  width: 800
-  height: 533
-thumbnail:
-  image: /assets/stories/thumbs/presenting-sipwise.webp
-  width: 240
-  height: 160
 ---
 
-The bottles are on the meeting table in this photo. Earlier in the process I might have had one of those lids open in front of me. At a presentation I needed to put it back together, close the laptop if necessary, and explain why anybody might want the thing.
+The bottles were on the meeting table in [the photo on my homepage](../../#presenting-sipwise). Earlier in the process I might have had one of those lids open in front of me. At a presentation I needed to put it back together, close the laptop if necessary, and explain why anybody might want the thing.
 
 Moving between circuits, design, packing and talking to customers suited me. A question in one place often showed me something I’d missed in another. It could also fool me into thinking that because I understood the problem, I was the right person to solve it.
 

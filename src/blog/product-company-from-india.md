@@ -1,5 +1,5 @@
 ---
-title: "The product company I’d like to build"
+title: "To become the best product innovation company in the world"
 description: "What I hope Sipwise can learn by making one everyday object well."
 date: 2026-11-29
 topic: sipwise
@@ -15,15 +15,14 @@ thumbnail:
   height: 160
 ---
 
-On our office wall I wrote, “We strive to become the best product innovation company in the world.” It’s a very big sentence to have looking over your shoulder when you’re trying to get a bottle lid right. I put it there because I want us to build a product company from India that pays close attention to things people use every day.
+What is your vision for the company's future (3-5 years)?
 
-A bottle has been a good place to learn. Somebody who picks one up in a shop can turn it in their hands, take the lid off, or decide in a few seconds that it won’t fit in their bag. They get to make up their own mind about the details I’ve spent months thinking about. I like that about building a physical thing.
+Short answer - To build Sipwise into the Apple of everyday wellness — known for quality, experience, and the kind of product magic that makes people say “wow.”
 
-I hope we earn the chance to bring that care to other products. For now the question I can actually answer is a smaller one. What can we change on this bottle that someone will still appreciate a month after they’ve bought it?
+To elaborate, our vision is to create a global product brand from India that doesn’t just add tech to daily life, but transforms how people experience it. Just like Apple redefined what phones and laptops could feel like, we want to reimagine hydration, nutrition, and everyday health through beautifully built, behavior-shaping products. Not just smart — thoughtful. Not just functional — delightful. In the next 3–5 years, Sipwise will stand for design precision, everyday impact, and products people are genuinely excited to use, gift, and talk about.
 
-<figure class="journey-photo" id="team-slide">
-  <img src="../../assets/stories/team-slide.webp" width="2174" height="988" loading="lazy" alt="A slide from a past talk describing ownership and roles on a small product team">
-  <figcaption>A slide from an earlier talk about working at Sipwise</figcaption>
-</figure>
+Smart Bottles are just the entry point, we have more products lined up. We are actually a Product Innovation Company. I have this written in the office wall "We strive to become the Best Product Innovation Company in the World"
 
-I finished an earlier talk with this invitation to join us. The bit I still care most about is ownership. The person closest to a problem on the bench often sees the smallest useful change first.
+I often wonder, if everyone know how it should be done, then why dont everyone do it? And probably that is what separates Good companies from Great companies.
+
+We are in constant pursuit of that transformation.

@@ -45,3 +45,23 @@ I wouldn’t call our first bottle perfect. I’m glad we got it into people’s
 Suppose someone tells us the reminder is easy to miss. I’d want to know where the bottle was, what else was happening, and what they noticed first. A bottle tucked behind a laptop is a different test from the same bottle in a bright kitchen.
 
 We can try putting the bottle where the person normally keeps it and see what happens while their attention is elsewhere. Can they tell what the light means when they do see it? That’s a small experiment we can run before deciding what to change. It gives the team something more concrete to discuss than whether the reminder is bright enough in the workshop.
+
+## Keeping the first prototype simple
+
+Early on, I could picture a bottle that both reminded me and kept track of what I drank. I still needed an answer to a more basic question. Would I notice a cue from the bottle while I was working?
+
+That question gave me something to try before I worried about the finished enclosure or the display. I could put a rough version where I usually kept my water and pay attention to what happened. A prototype is most useful to me when I can say what I want to find out before I start building it.
+
+## Why I still sketch things first
+
+I spent some of my student years crouched over drawings with a brush in my hand. I still like the moment when somebody stops to look. They tend to notice a detail I hadn’t realised I’d made important.
+
+This little Sipwise sketch doesn’t have to be much to be useful. There’s a light on a bottle, a person tilting it for a drink, and a phone. I can hand that page across a table and ask someone what they think happens between the first picture and the last.
+
+A pencil makes it easy for the next person to change the idea. That’s often what I want from a drawing, particularly while the product is still taking shape.
+
+## Asking a better question about a draft
+
+If I show someone a sketch and ask whether they like it, I tend to get a polite answer. Asking where they looked first, or what they’d do next, gives them something specific to respond to.
+
+I find this especially useful before a design has been cleaned up. There’s less work to protect, and I’m more willing to change the shape of it. It’s one of the reasons I still like to [start on paper](../sketching-before-building/).

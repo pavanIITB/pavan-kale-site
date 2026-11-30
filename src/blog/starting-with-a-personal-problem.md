@@ -37,3 +37,9 @@ When I graduated in 2023, I chose to keep going. The sticky note makes me smile 
 That little note eventually gave me something to stand beside and talk about. At the booth I could finally ask someone else to pick up the bottle and tell me whether the idea made sense to them.
 
 [My early introduction to Sipwise](https://www.linkedin.com/posts/pavan-kale-548871185_sipwise-intro-video-activity-7170703765241479171-WgHw)
+
+## A reminder that fits into the day
+
+A reminder on a phone can disappear with a swipe. A light on the bottle puts the cue beside the water. That was the part of [the original idea](../starting-with-a-personal-problem/) I wanted to keep.
+
+I picture someone who’s halfway through a call and sees the bottle out of the corner of their eye. The cue has to be visible enough to notice and gentle enough to live with. They might be in the middle of something and take the sip later. I want the design to leave room for that. A reminder that feels at home on a busy desk is one I’d be glad to use myself.

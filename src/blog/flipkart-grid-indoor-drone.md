@@ -4,7 +4,7 @@ description: "The challenge of getting a student drone to find its way without G
 date: 2026-11-27
 topic: projects
 cover:
-  image: /assets/portfolio/indoor-drone.jpg
+  image: /assets/portfolio/indoor-drone.webp
   alt: "CAD drawing of the underside of an indoor drone"
   caption: "CAD rendering from our Flipkart GRiD project"
   width: 1192

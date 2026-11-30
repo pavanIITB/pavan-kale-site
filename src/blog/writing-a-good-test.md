@@ -4,7 +4,7 @@ description: "A lesson from getting student aircraft off the bench."
 date: 2026-11-26
 topic: notes
 cover:
-  image: /assets/portfolio/trainer-on-bench.jpg
+  image: /assets/portfolio/trainer-on-bench.webp
   alt: "A student trainer aircraft on a workbench"
   caption: "An AeRoVe trainer aircraft on the bench"
   width: 1200

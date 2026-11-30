@@ -19,11 +19,23 @@ The grey lid on the left is open, with wires poking out. By the picture on the r
 
 One early question was whether I’d notice the reminder while I was working. Later I wanted to know if someone opening the box would understand the light without my help. I could have spent months refining the enclosure and still learned very little about either of those things.
 
+<figure class="journey-photo" id="learning-slide">
+  <img src="../../assets/stories/learning-slide.webp" width="2454" height="1204" loading="lazy" alt="A slide listing visualising, measuring, correcting and setting priorities">
+  <figcaption>A few habits I wanted to practise while building the bottle</figcaption>
+</figure>
+
+I wrote “visualise, measure, correct” in these notes. Drawing the lid helped me describe what I hoped would happen. Putting it on a desk gave me a chance to see where I was wrong.
+
 <figure class="journey-photo">
   <img src="../../assets/stories/factory-slide.webp" width="1385" height="757" loading="lazy" alt="A presentation slide showing factory visits and rows of parts">
   <figcaption>A slide from my product notes about getting out of the office</figcaption>
 </figure>
 
 Visiting a factory gave me a different view again. Put a row of nominally identical parts on the table and you start asking what happens when one of them fits a little differently. I found it easier to understand that standing beside the work than looking at one good sample back at my desk.
+
+<figure class="journey-photo" id="execution-slide">
+  <img src="../../assets/stories/execution-slide.webp" width="1385" height="751" loading="lazy" alt="A presentation slide about carrying an idea through to a working product">
+  <figcaption>The last slide in these notes was about getting something built</figcaption>
+</figure>
 
 I wouldn’t call our first bottle perfect. I’m glad we got it into people’s hands while there was still so much we could change. Their experience gave us a much better idea of [what to work on next](../from-one-unit-to-a-batch/).

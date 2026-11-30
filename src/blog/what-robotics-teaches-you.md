@@ -4,7 +4,7 @@ description: "A short note on integration from student robotics."
 date: 2026-11-26
 topic: notes
 cover:
-  image: /assets/portfolio/doctor-pi.jpg
+  image: /assets/portfolio/doctor-pi.webp
   alt: "Pavan working on the Doctor Pi robot"
   caption: "Working on Doctor Pi at IIT Bombay"
   width: 900

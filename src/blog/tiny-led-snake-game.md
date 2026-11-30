@@ -4,7 +4,7 @@ description: "A small Arduino makerthon project that rewarded a tight scope."
 date: 2026-11-27
 topic: projects
 cover:
-  image: /assets/portfolio/breadboard.jpg
+  image: /assets/portfolio/breadboard.webp
   alt: "An LED matrix connected to a breadboard and wires"
   caption: "The LED matrix and wiring from my Snake project"
   width: 1200

@@ -29,4 +29,11 @@ I drew it in three little pictures. The lid blinks, someone takes a drink, and t
 
 When I graduated in 2023, I chose to keep going. The sticky note makes me smile now. Before there was a company, there was a person at a desk who could draw himself a perfectly legible instruction and still forget to follow it.
 
+<figure class="journey-photo" id="sipwise-stand">
+  <img src="../../assets/stories/sipwise-stand.webp" width="1385" height="922" loading="lazy" alt="Pavan and a colleague at a Sipwise stand with bottles on the table">
+  <figcaption>At the Sipwise stand</figcaption>
+</figure>
+
+That little note eventually gave me something to stand beside and talk about. At the booth I could finally ask someone else to pick up the bottle and tell me whether the idea made sense to them.
+
 [My early introduction to Sipwise](https://www.linkedin.com/posts/pavan-kale-548871185_sipwise-intro-video-activity-7170703765241479171-WgHw)

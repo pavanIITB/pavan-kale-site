@@ -15,6 +15,13 @@ thumbnail:
   height: 134
 ---
 
+<figure class="journey-photo" id="friends">
+  <img src="../../assets/stories/friends.webp" width="1385" height="1039" loading="lazy" alt="A group of friends leaning into the frame for a selfie">
+  <figcaption>A photo with friends from my student years</figcaption>
+</figure>
+
+I like starting with this photo of my friends. So much of what I remember from IIT Bombay happened in company, whether we were trying to get something working or just squeezing everyone into a picture.
+
 If I had to pick one thing IIT Bombay gave me, it would be rigour. A classmate asking “How do you know?” could send me all the way back to the bench. Having people around who would ask that question, then stick around to help answer it, was a privilege.
 
 <figure class="journey-photo">

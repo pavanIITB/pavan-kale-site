@@ -29,7 +29,7 @@ If I had to pick one thing IIT Bombay gave me, it would be rigour. A classmate a
   <figcaption>My student LED matrix project</figcaption>
 </figure>
 
-This little grid is eight lights wide. I used it to build [Snake at an Arduino makerthon](../tiny-led-snake-game/). I could hand the game to somebody and watch a missed turn happen. With a student aircraft the feedback took longer, and with my [thesis hive](../beehive-monitoring-thesis/) I had to think about what a record would mean days later. The evidence looked different each time.
+This little grid is eight lights wide. I used it to build [Snake at an Arduino makerthon](#snake-on-an-eight-by-eight-display). I could hand the game to somebody and watch a missed turn happen. With a student aircraft the feedback took longer, and with my [thesis hive](../beehive-monitoring-thesis/) I had to think about what a record would mean days later. The evidence looked different each time.
 
 <figure class="journey-photo">
   <img src="../../assets/stories/campus-collage.webp" width="1385" height="770" loading="lazy" alt="A collage of group photos, a tree and a student writing on a board">
@@ -56,7 +56,7 @@ When the answer is taking a while, writing down what I’ve tried makes it easie
 
 I’ve come back to a test and remembered the result without remembering what I changed. A line or two at the time saves me from trying to recreate it from memory.
 
-What I changed, what I saw, and what I want to try next are usually enough. A note can make it easier for somebody else to pick up the work. It also gives me a better starting point the next time I see the [same kind of bug](../what-debugging-taught-me/).
+What I changed, what I saw, and what I want to try next are usually enough. A note can make it easier for somebody else to pick up the work. It also gives me a better starting point the next time I see the [same kind of bug](#what-debugging-taught-me-at-iit-bombay).
 
 ## Writing a test someone else can run
 

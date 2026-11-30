@@ -6,13 +6,6 @@ headline: Hi there, I’m Pavan Kale.
 intro: I’m the founder of Sipwise. Thanks for stopping by. These are a few of the people and places that got me here.
 ---
 
-<figure class="journey-photo" id="presenting-sipwise">
-  <img src="assets/stories/presenting-sipwise.webp" width="800" height="533" loading="lazy" alt="Pavan standing beside a screen with two bottles on the meeting table">
-  <figcaption>Talking through Sipwise with bottles on the table</figcaption>
-</figure>
-
-These days there’s usually a bottle on the table when I’m explaining what I do. In this photo there are two. Before I had anything to show people at a meeting, there was a yellow note above my desk reminding me to drink water. It took a few years to get from one picture to the other.
-
 ## Before there was a bottle
 
 At M. Prakash Academy, we looked at seven ways to prove Pythagoras’ theorem. We already knew the answer and there was still something worth figuring out. I owe quite a bit of that curiosity to [my teachers and my parents](blog/what-iit-bombay-gave-me/#where-my-curiosity-started).
@@ -31,9 +24,9 @@ That’s me on Sameer Hill in 2018. The view still thrills me. Down on campus I 
 
 One of our early projects was [Doctor Pi](blog/doctor-pi-student-robot/), an arm with a camera that we pointed at leaves. When the joints moved, the camera angle changed, and suddenly our neat little test wasn’t so neat. It was a good place to learn how much I’d missed the first time around.
 
-<figure class="journey-photo" id="trainer-in-flight">
-  <img src="assets/portfolio/trainer-in-flight.webp" width="788" height="530" loading="lazy" alt="Student-built trainer aircraft in flight">
-  <figcaption>An AeRoVe trainer aircraft in flight</figcaption>
+<figure class="journey-photo" id="student-aircraft-team">
+  <img src="assets/portfolio/student-aircraft-team.webp" width="1000" height="680" loading="lazy" alt="Four students holding a brightly coloured trainer aircraft">
+  <figcaption>With a student-built trainer aircraft at IIT Bombay</figcaption>
 </figure>
 
 I also worked on controls with [Team AeRoVe](blog/aerove-student-flight-projects/), building and testing trainer aircraft at IIT Bombay.

@@ -1,42 +1,34 @@
 ---
-title: "How Sipwise started"
+title: "The origin of sipwise"
 seoTitle: "How Sipwise Started at IIT Bombay | Pavan Kale"
 description: "A full bottle, a habit I kept missing, and an idea for the bottle itself."
 date: 2026-11-26
 topic: sipwise
-cover:
-  image: "/assets/stories/desk-reminder.webp"
-  alt: "A handwritten reminder to drink water above a desk covered in drawings"
-  caption: "The little yellow note above my desk says “DRINK WATER!”"
-  width: 1385
-  height: 1039
-thumbnail:
-  image: /assets/stories/thumbs/desk-reminder.webp
-  width: 240
-  height: 180
 ---
 
-If you look just above the papers, there’s a small yellow note with a drawing of a bottle and the words “DRINK WATER!” That was my first hydration reminder. I’d sit down with a full bottle and get up hours later with most of it still there.
-
-I liked tracking things, so I tried the apps. They asked me to log the drink I’d just taken and sent notifications I could clear without reaching for the water. A bottle with a temperature display gave me a different idea. The electronics were already travelling with the water. Could the bottle tell me something I cared about, or give me a nudge right where I needed it?
+Sipwise Founding journey has been intense, unpredictable, and honestly, the most thrilling experience of my life. I graduated from IIT Bombay in 2023 and made a deliberate decision not to sit for placements. No backup, no fallback. Just clarity — I wanted to build.
 
 <figure class="journey-photo">
-  <img src="../../assets/stories/bottle-sketch.webp" width="1385" height="570" loading="lazy" alt="Three pencil sketches labelled Blink, Drink and Sync">
-  <figcaption>Blink, drink, sync. An early sketch of how the bottle might work.</figcaption>
+  <img src="../../assets/stories/desk-reminder.webp" width="1385" height="1039" loading="lazy" alt="A handwritten reminder above my desk">
+  <figcaption>can you spot that sticky note on the wall? That was supposed to be my reminder to drink water</figcaption>
 </figure>
 
-I drew it in three little pictures. The lid blinks, someone takes a drink, and the bottle syncs. There were plenty of gaps in that drawing. The one I needed to fill first was whether anybody else wanted to use it that way. Entrepreneurship classes and GDC Incubate at IIT Bombay had given me a good reason to ask people about the problem before I got carried away with the hardware.
+Sipwise was born from a problem that most people ignore but feel every day — dehydration. It impacts focus, energy, and long-term health, yet no one talks about it. I used to track everything — workouts, expenses, daily habits — and tried every water-tracking app out there. None stuck; they demanded tedious manual logging or sent bland reminders I quickly dismissed. Then I spotted a temperature-sensing bottle and thought, “What a useless gimmick—what would I do by knowing temperature of water.” That’s when it hit me: instead of tracking temperature, it could track my water intake, and even better, if it could remind me to drink water! Growing up with a family history of kidney stones, we were acutely aware of how vital proper hydration is, so the concept resonated immediately.
 
-When I graduated in 2023, I chose to keep going. The sticky note makes me smile now. Before there was a company, there was a person at a desk who could draw himself a perfectly legible instruction and still forget to follow it.
+I saw an opportunity to address this with something real, habit-forming, and product-led — not another app or tracker that gets uninstalled in a week. Even then, I didn’t rush to prototype. Thanks to GDC Incubate and entrepreneurship courses at IIT Bombay, I knew that deep customer discovery and problem validation must come first—and I was fortunate that competitors had already proven genuine demand. What followed was chaos — the good kind. I went from designing circuits one day to fixing supply-chain breakdowns the next. From pitching to corporates in the morning to manually packing shipments at night. Every win was hard-earned. Every failure was expensive. But every single step taught me more than any classroom ever could.
 
-<figure class="journey-photo" id="sipwise-stand">
-  <img src="../../assets/stories/sipwise-stand.webp" width="1385" height="922" loading="lazy" alt="Pavan and a colleague at a Sipwise stand with bottles on the table">
-  <figcaption>At the Sipwise stand</figcaption>
+<figure class="journey-photo">
+  <img src="../../assets/stories/bottle-sketch.webp" width="1385" height="570" loading="lazy" alt="Early sketches of the bottle">
+  <figcaption>Blink, drink, sync.</figcaption>
 </figure>
 
-That little note eventually gave me something to stand beside and talk about. At the booth I could finally ask someone else to pick up the bottle and tell me whether the idea made sense to them.
+Being a generalist helped me move fast. I could operate across hardware, design, marketing, and operations — and most importantly, connect the dots between them. I’ve had to make decisions with incomplete data, build workarounds overnight, and unblock teams mid-crisis. There’s no script for this — just speed, intuition, and ownership. This journey has been far from safe, but it’s been real. And that’s what makes it exciting. I’ve learned to stay calm in chaos, move with urgency, and build without waiting for perfect conditions — because those never come. In all this, responses like "ohhh this is exactly what I want, how much is it for" keeps us going!
 
-[My early introduction to Sipwise](https://www.linkedin.com/posts/pavan-kale-548871185_sipwise-intro-video-activity-7170703765241479171-WgHw)
+Even today I get taunts from my family, that, had I taken the placement route, then by this time we would have had our own car, house, etc. At the same time they are very supportive. Without a second thought, they invested their life's savings into it.
+
+I have no choice but to be successful. But I love this thrill.
+
+If you ask me if I would do it all over again? Hell yes, and certainly much faster!
 
 ## A reminder that fits into the day
 

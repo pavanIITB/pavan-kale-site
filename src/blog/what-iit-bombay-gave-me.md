@@ -63,3 +63,11 @@ What I changed, what I saw, and what I want to try next are usually enough. A no
 A good test starts with a question you can answer from what you see. With a student aircraft, it helps to know which part of the flight you’re trying to understand before you go to the field.
 
 I like to write down what I’d count as success before I run the test. If someone else can take the note and get the same answer, I’ve probably described it clearly enough. If they can’t, I get to learn what I left out.
+
+## Where my curiosity started
+
+The hill [in the homepage photograph](../../#sameer-hill) is at IIT Bombay, in 2018. By the time I got there, I’d spent years asking the sort of questions that could easily have been waved away. Two teachers I remember with affection are Sachin Jadhav sir and Neelam miss. My parents deserve a lot of credit for those years, too.
+
+One memory from M. Prakash Academy has stayed with me longer than my board marks. We looked at seven proofs of Pythagoras’ theorem. The relationship between the sides of a right triangle stayed exactly the same. What changed was where you drew a line, or which pieces you chose to move. I liked discovering that someone else could see something in the same drawing that I’d missed.
+
+At home it was *Phineas and Ferb*, Rob’s craft shows, the Discovery Channel and Stephen Hawking. A cartoon invention and a question about the universe could comfortably occupy the same afternoon. I’m glad I had room for both. Years later, a student workshop felt like a familiar place remarkably quickly.

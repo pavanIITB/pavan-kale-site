@@ -4,11 +4,11 @@ description: "Trainer flights, design reviews, and the limits of a simulation."
 date: 2026-11-27
 topic: projects
 cover:
-  image: /assets/portfolio/student-aircraft-team.webp
-  alt: "Four students holding a brightly coloured trainer aircraft"
-  caption: "With a student-built trainer aircraft at IIT Bombay"
-  width: 1000
-  height: 680
+  image: /assets/portfolio/trainer-in-flight.webp
+  alt: "Student-built trainer aircraft in flight"
+  caption: "An AeRoVe trainer aircraft in flight"
+  width: 788
+  height: 530
 ---
 
 I worked on controls with Team AeRoVe at IIT Bombay’s Unmesh Mashruwala Innovation Cell (UMIC). For the Barcelona Smart Drone Challenge, we built trainer aircraft and used them to get flight experience while the competition design was still in progress.
